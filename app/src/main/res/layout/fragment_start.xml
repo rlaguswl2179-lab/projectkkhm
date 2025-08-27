@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <Button
+        android:id="@+id/btn_start"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:text="신발 정리 시작"
+        android:textColor="@android:color/black"
+        android:textSize="20sp"
+        android:background="@drawable/toss_button"
+        android:backgroundTint="@null"
+        android:layout_margin="16dp"/>
+
+
+</LinearLayout>
